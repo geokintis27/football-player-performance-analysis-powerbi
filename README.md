@@ -203,7 +203,7 @@ The dataset used in this project was obtained from Kaggle and remains subject to
 
 ## Author
 
-**Liam**
+**Georgios Kintis**
 
 Data Analysis Seminar  
 National and Kapodistrian University of Athens (NKUA)
